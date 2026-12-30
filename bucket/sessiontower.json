@@ -1,12 +1,12 @@
 {
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Find, resume and relay AI coding-agent sessions from one terminal list",
   "homepage": "https://github.com/CHOOSLA/sessiontower",
   "license": "MIT OR Apache-2.0",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/CHOOSLA/sessiontower/releases/download/v0.1.0/sessiontower-x86_64-pc-windows-msvc.zip",
-      "hash": "471d3838d307a66e7c94244d9415905f1e3b09a5baeccac62790ca17bd62882c"
+      "url": "https://github.com/CHOOSLA/sessiontower/releases/download/v0.2.0/sessiontower-x86_64-pc-windows-msvc.zip",
+      "hash": "dafae416d74cb2b69095f879a701344e36a898ab694c9bf3b6fecc3c7d7e6403"
     }
   },
   "bin": "sessiontower.exe",
